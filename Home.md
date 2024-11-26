@@ -1,1 +1,5 @@
-Welcome to the Aatma wiki!
+# Home
+
+***
+
+Welcome to Aatma wiki!
