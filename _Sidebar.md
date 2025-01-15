@@ -1,7 +1,7 @@
 Pages
-# [Home](https://github.com/MtuciQuad/iflight-wiki/wiki)
-# [Getting Started](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started)
-# [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)
-# [Motor Protocols]
-# [IMU]
-# [Filtering]
+## [Home](https://github.com/MtuciQuad/iflight-wiki/wiki)
+## [Getting Started](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started)
+## [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)
+## [Motor Protocols]
+## [IMU]
+## [Filtering]
