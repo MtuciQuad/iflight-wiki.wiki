@@ -23,7 +23,6 @@ Motor enumeration is divided into Virtual and Real, where:
 ** picture of Virtual motor orientation **
 </pre>
 
-
 <br /> The User will be required to know (or check) the Real enumeration of their motors, and input them into the V2R(Virtual to Real) array in the setup process on any new device (more on this in [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)).
 
 
