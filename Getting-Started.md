@@ -10,13 +10,13 @@ Pitch, Roll and Yaw orientation of axis has been standardised to use the [Aircra
 
 ## Motor enumeration
 Motor enumeration in software is divided into Virtual and Real
-///      virtual:           blitz:
-///       2cc   1cw         3cc   1cw
-///        \\   //           \\   //
-///           o                 o
-///        //   \\           //   \\
-///       3cw   4cc         4cw   2cc
-** picture of motor orientation **
+      virtual:           blitz:
+       2cc   1cw         3cc   1cw
+        \\   //           \\   //
+           o                 o
+        //   \\           //   \\
+       3cw   4cc         4cw   2cc
+< br / > ** picture of motor orientation **
 
 ## Working frequency
 
