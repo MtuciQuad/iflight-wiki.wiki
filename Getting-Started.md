@@ -17,7 +17,7 @@ Motor enumeration in software is divided into Virtual and Real
 <br/>           o                 o
 <br/>        //   \\           //   \\
 <br/>       3cw   4cc         4cw   2cc
-<pre />
+</pre>
 <br/> ** picture of motor orientation **
 
 ## Working frequency
