@@ -12,6 +12,7 @@ Pitch, Roll and Yaw orientation of axis has been standardised to use the [Aircra
 Motor enumeration is divided into Virtual and Real, where:
 * Virtual is what the software uses for clear and streamlined motor mixing
 * Real is the motor enumeration on your device as is
+
 <br /> The User will be required to know (or check) the Real enumeration of their motors, and input them into the V2R(Virtual to Real) array in the setup process on any new device (more on this in [Configs](ttps://github.com/MtuciQuad/iflight-wiki/wiki/Configs)).
 <pre>
       virtual:           blitz:
