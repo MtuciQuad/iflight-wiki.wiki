@@ -7,4 +7,7 @@
 # Working frequency
 
 
+# Initialisation process
+
+
 # etc.
