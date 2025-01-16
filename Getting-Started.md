@@ -30,5 +30,6 @@ Motor enumeration is divided into Virtual and Real, where:
 The frequency of the main working loop is fixed at 4000 Hz
 
 ## Initialisation process
+**This is subject to change**
 
 ## etc...
