@@ -1,4 +1,4 @@
-1. download iboot pc to pc
+1. download iboot pc to your pc
 2. set up permissions for iboot pc
 3. compile iboot for the specified drone configuration 
 4. load iboot through stm32cubeprogrammer
