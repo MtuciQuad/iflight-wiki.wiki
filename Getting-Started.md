@@ -1,8 +1,8 @@
 ## Contents
 1. [Orientation](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#orientation)
-2. [Motor enumeration](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#motors)
-3. [Working frequency](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#frequency)
-4. [Initialisation process](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#initialisation)
+2. [Motor enumeration](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#motor-enumeration)
+3. [Working frequency](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#working-frequency)
+4. [Initialisation process](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started#initialisation-process)
 
 ## Orientation
 Pitch, Roll and Yaw orientation of axis has been standardised to use the [Aircraft Principal Axis](https://en.wikipedia.org/wiki/Aircraft_principal_axes). Doing so will allow for a more uniform software development, eliminating the confusion of which axis orientation was used where. Regarding the user input, only the knowledge of the orientation of the imu on the flight controller will be required (read more on this in the [IMU](https://github.com/MtuciQuad/iflight-wiki/wiki/IMU) segment).
