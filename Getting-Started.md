@@ -25,6 +25,7 @@ Motor enumeration is divided into Virtual and Real, where:
 <br /> ** picture of Virtual motor orientation **
 
 ## Working frequency
+The frequency of the main working loop is fixed at 4000 Hz
 
 ## Initialisation process
 
