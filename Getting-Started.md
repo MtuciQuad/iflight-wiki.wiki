@@ -30,6 +30,6 @@ Motor enumeration is divided into Virtual and Real, where:
 The frequency of the main working loop is fixed at 4000 Hz
 
 ## Initialisation process
-**This is subject to change**
-
-## etc...
+**Subject to change**
+<br /> The device must be set on a solid surface and left undisturbed after connecting the battery, to allow the smooth initialisation of imu and motors, as well as calibration of the gyroscope.
+<br /> The sticks on the remote controller must be set to default and the throttle set to 0 before the device can be armed.
