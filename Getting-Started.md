@@ -13,16 +13,18 @@ Motor enumeration is divided into Virtual and Real, where:
 * Virtual is what the software uses for clear and streamlined motor mixing
 * Real is the motor enumeration on your device as is
 
-<br /> The User will be required to know (or check) the Real enumeration of their motors, and input them into the V2R(Virtual to Real) array in the setup process on any new device (more on this in [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)).
 <pre>
-      virtual:           blitz:
-       2cc   1cw         3cc   1cw
-        \\   //           \\   //
-           o                 o
-        //   \\           //   \\
-       3cw   4cc         4cw   2cc
+      virtual:
+       2cc   1cw 
+        \\   // 
+           o   
+        //   \\  
+       3cw   4cc 
 </pre>
 <br /> ** picture of Virtual motor orientation **
+
+<br /> The User will be required to know (or check) the Real enumeration of their motors, and input them into the V2R(Virtual to Real) array in the setup process on any new device (more on this in [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)).
+
 
 ## Working frequency
 The frequency of the main working loop is fixed at 4000 Hz
