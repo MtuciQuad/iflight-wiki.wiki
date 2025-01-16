@@ -1,7 +1,7 @@
 Pages
 ## [Home](https://github.com/MtuciQuad/iflight-wiki/wiki)
 ## [Getting Started](https://github.com/MtuciQuad/iflight-wiki/wiki/Getting-Started)
-## [Loading Firmware]()
+## [Loading Firmware](https://github.com/MtuciQuad/iflight-wiki/wiki/Loading-firmware)
 ## [Remote control]()
 ## [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)
 ## [Motor Protocols](https://github.com/MtuciQuad/iflight-wiki/wiki/Motor-Protocols)
