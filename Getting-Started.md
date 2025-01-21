@@ -6,7 +6,7 @@
 
 ## Orientation
 Pitch, Roll and Yaw orientation of axis has been standardised to use the [Aircraft Principal Axis](https://en.wikipedia.org/wiki/Aircraft_principal_axes). Doing so will allow for a more uniform software development, eliminating the confusion of which axis orientation was used where. Regarding the user input, only the knowledge of the orientation of the imu on the flight controller will be required (read more on this in the [IMU](https://github.com/MtuciQuad/iflight-wiki/wiki/IMU) segment).
-<br /> ![Aircraft Principal Axis](https://github.com/MtuciQuad/iflight-wiki/blob/main/aircraft_orientation.png)
+<br /> ![Aircraft Principal Axis](https://github.com/MtuciQuad/iflight-wiki/blob/main/aircraft_orientation.jpg)
 
 ## Motor enumeration
 Motor enumeration is divided into Virtual and Real, where:
