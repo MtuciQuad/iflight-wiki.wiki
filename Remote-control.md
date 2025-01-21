@@ -1,5 +1,5 @@
 ## Operation of the remote controller, the DOs and DON'Ts
-Primarily the Radiomaster series controllers will be used, thus the config file for the correct settings can be found [HERE]()
+Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE]()
 
 ### _**NEVER turn the controller on without connecting the antenna first!**_
 _This can lead to permanent remote controller damage!_
