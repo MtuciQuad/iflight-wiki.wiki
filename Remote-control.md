@@ -20,6 +20,8 @@ _This can lead to permanent remote controller damage!_
 Before the controller is switched on, all switches must be set to their default position (UP) and the throttle stick must be set to zero.
 
 ## Binding
+`****todo!!!!****`
+
 
 ## Controls
 Using the Radiomaster controller as an example, the configuration of important sticks used for the drone control can be seen below:
