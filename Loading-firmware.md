@@ -1,3 +1,5 @@
+Follow these 8 easy steps to flash the bootloader and firmware to the new device
+
 1. Download iboot_pc to your PC
 2. Compile iboot_pc and add to PATH
 3. set up permissions for iboot_pc through:
