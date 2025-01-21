@@ -11,5 +11,5 @@
 4. Clone the iboot repository and compile for the specified drone configuration by enabling the correct feature in Cargo.toml
 5. Generate a binary file with `cargo objcopy --release -- -O binary iboot.bin` 
 5. Erase flash memory from the device and load iboot.bin through stm32cubeprogrammer
-6. Compile firmware with feature corresponding to your flight controller selected in Cargo.toml
+6. Compile firmware with the feature corresponding to your flight controller selected in Cargo.toml
 7. Execute `cargo run -r` and connect the device to the PC for flashing
