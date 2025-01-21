@@ -2,7 +2,7 @@
 
 1. Download iboot_pc to your PC
 2. Compile iboot_pc and add to PATH
-3. set up permissions for iboot_pc through:
+3. Set up permissions for iboot_pc through:
 > * connect the device that will be flashed with software
 > * in console execute `ls /dev`
 > * locate the port your device is connected to (eg. ttyACM0)
