@@ -51,3 +51,4 @@ This section will only be relevant in the development process as a reference:
 > * RIGHT BUMPER - CH10
 
 ## Custom Voice & Sounds
+Will add this at a later date. Overall a very easy procedure, just use audacity to select the correct frequency of ??? and use the .wav file format; load only directly to the SD card.
