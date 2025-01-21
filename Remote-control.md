@@ -1,13 +1,16 @@
 ## Configs, the DOs and DON'Ts
 Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE]().
-If you wish to configure the controller yourself, ensure:
-1. Select tbsagent
-2. inside the reciever on the drone (eg xfnano rx) output map, select n i sbus
+If you wish to configure the controller yourself, firstly check which radio control protocol your drone is using.
+If you are using the **TBS Agent** protocol:
+1. Open settings and select TBS Agent
+2. From the list select your drone's reciever (eg. XF Nano RX)
+3. Select Output Map and set Output 1 to n.i.SBUS
 
-if express lrs
-1. select ^^
-2. at the bottom in other devices, selecty the reciever on the drone
-3. protocol - select inverted sbus
+If you are using the **Express LRS**:
+1. Open settings and select ExpressLRS
+2. Select Other Devices(at the bottom of the list)
+3. From the list select your drone's reciever
+3. Select Protocol and set it to inverted SBUS
 
 
 ### _**NEVER turn the controller on without connecting the antenna first!**_
