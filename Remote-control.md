@@ -5,7 +5,9 @@ If you wish to configure the controller yourself, ensure:
 2. inside the reciever on the drone (eg xfnano rx) output map, select n i sbus
 
 if express lrs
-1. 
+1. select ^^
+2. at the bottom in other devices, selecty the reciever on the drone
+3. protocol - select inverted sbus
 
 
 ### _**NEVER turn the controller on without connecting the antenna first!**_
