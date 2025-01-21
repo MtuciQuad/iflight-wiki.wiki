@@ -1,5 +1,5 @@
 ## Configs, the DOs and DON'Ts
-Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE]().
+Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE](https://github.com/MtuciQuad/iflight-wiki/blob/main/model00.yml).
 If you wish to configure the controller yourself, firstly check which radio control protocol your drone is using.
 If you are using the **TBS Agent** protocol:
 1. Open settings and select TBS Agent
