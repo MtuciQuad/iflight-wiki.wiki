@@ -1,4 +1,4 @@
-## Condigs, the DOs and DON'Ts
+## Configs, the DOs and DON'Ts
 Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE]()
 
 ### _**NEVER turn the controller on without connecting the antenna first!**_
