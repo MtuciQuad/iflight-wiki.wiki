@@ -20,7 +20,7 @@ _This can lead to permanent remote controller damage!_
 Before the controller is switched on, all switches must be set to their default position (UP) and the throttle stick must be set to zero.
 
 ## Binding
-`****todo!!!!****`
+Binding procedures for [ELRS](https://www.expresslrs.org/quick-start/binding/#traditional-binding) and [TBS Agent](https://www.team-blacksheep.com/media/files/[tbs-agentx-manual.pdf](https://www.team-blacksheep.com/media/files/tbs-agentx-manual.pdf?srsltid=AfmBOorrLMIPBUCe-ffVCfayS7cnvBpkb2WZV_GIw0sGiz4SBkyO8Shk)?srsltid=AfmBOorrLMIPBUCe-ffVCfayS7cnvBpkb2WZV_GIw0sGiz4SBkyO8Shk)
 
 
 ## Controls
