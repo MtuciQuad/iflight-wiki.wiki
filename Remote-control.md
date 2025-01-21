@@ -1,4 +1,4 @@
-## This section is dedicated to explanation of the operation of the remote controller 
+Operation of the remote controller, the DOs and DON'Ts
 Primarily the Radiomaster series controllers will be used, thus the config file for the correct settings can be found [HERE]()
 
 ### **NEVER turn the controller on without connecting the antenna first!**
