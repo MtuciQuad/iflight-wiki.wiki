@@ -1,11 +1,20 @@
 ## Configs, the DOs and DON'Ts
-Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE]()
+Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE]().
+If you wish to configure the controller yourself, ensure:
+1. Select tbsagent
+2. inside the reciever on the drone (eg xfnano rx) output map, select n i sbus
+
+if express lrs
+1. 
+
 
 ### _**NEVER turn the controller on without connecting the antenna first!**_
 _This can lead to permanent remote controller damage!_
 
 ## Switching On
 Before the controller is switched on, all switches must be set to their default position (UP) and the throttle stick must be set to zero.
+
+## Binding
 
 ## Controls
 Using the Radiomaster controller as an example, the configuration of important sticks used for the drone control can be seen below:
