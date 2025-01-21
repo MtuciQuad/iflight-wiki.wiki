@@ -9,7 +9,7 @@ Pitch, Roll and Yaw orientation of axis has been standardised to use the [Aircra
 <br /> ![Aircraft Principal Axis](https://github.com/MtuciQuad/iflight-wiki/blob/main/aircraft_orientation.jpg)
 
 ## Motor enumeration
-Motor enumeration is displayed as a number followed by two letters. The number represents the motor's number, while the letter represent Clockwise(CW) motor rotation and Counter-clockwise(CC) motor rotation.
+Motor enumeration is displayed as a number followed by two letters. The number represents the motor's number, while the letters represent Clockwise(CW) motor rotation and Counter-clockwise(CC) motor rotation.
 Motor enumeration is divided into Virtual and Real, where:
 * Virtual is what the software uses for clear and streamlined motor mixing
 * Real is the motor enumeration on your device as is
