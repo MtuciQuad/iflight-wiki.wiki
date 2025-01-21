@@ -6,7 +6,7 @@
 > * connect the device that will be flashed with software
 > * in console execute `ls /dev`
 > * locate the port your device is connected to (eg. ttyACM0)
-> * execute the following command in console, to find which group the port belongs to `stat /dev/ttyACM0`
+> * execute the following command in console to find which group the port belongs to `stat /dev/ttyACM0`
 > * add your user to the permission group (this step will vary depending on your system, for example on archlinux you would need to execute the following command `sudo gpasswd -a YOURUSER uucp`)
 4. Clone the iboot repository and compile for the specified drone configuration by enabling the correct feature in Cargo.toml
 5. Generate a binary file with `cargo objcopy --release -- -O binary iboot.bin` 
