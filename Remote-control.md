@@ -49,3 +49,5 @@ This section will only be relevant in the development process as a reference:
 > * RIGHT STICK vertical - CH2
 > * LEFT BUMPER - CH9
 > * RIGHT BUMPER - CH10
+
+## Custom Voice & Sounds
