@@ -13,15 +13,7 @@ Motor enumeration is divided into Virtual and Real, where:
 * Virtual is what the software uses for clear and streamlined motor mixing
 * Real is the motor enumeration on your device as is
 
-<pre>
-      virtual:
-       2cc   1cw 
-        \\   // 
-           o   
-        //   \\  
-       3cw   4cc 
-** picture of Virtual motor orientation **
-</pre>
+![Virtual Motor Orientation](https://github.com/MtuciQuad/iflight-wiki/blob/main/virtual_motor_orientation.png)
 
 <br /> The User will be required to know (or check) the Real enumeration of their motors, and input them into the V2R(Virtual to Real) array in the setup process on any new device (more on this in [Configs](https://github.com/MtuciQuad/iflight-wiki/wiki/Configs)).
 
