@@ -38,7 +38,7 @@ Using the Radiomaster controller as an example, the configuration of important s
 ![Radiomaster remote controler controls](https://github.com/MtuciQuad/iflight-wiki/blob/main/radiomaster.jpg)
 
 ## Channels bindings
-This section will only be relevant in the dev process as a reference:
+This section will only be relevant in the development process as a reference:
 > * SA - CH5
 > * SB - CH6
 > * SC - CH7
