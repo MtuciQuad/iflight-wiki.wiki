@@ -6,7 +6,7 @@ If you are using the **TBS Agent** protocol:
 2. From the list select your drone's reciever (eg. XF Nano RX)
 3. Select Output Map and set Output 1 to n.i.SBUS
 
-If you are using the **Express LRS**:
+If you are using the **Express LRS** protocol:
 1. Open settings and select ExpressLRS
 2. Select Other Devices(at the bottom of the list)
 3. From the list select your drone's reciever
