@@ -4,7 +4,7 @@
 3. [Binding](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#binding)
 4. [Controls](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#controls)
 5. [Channels bindings](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#channels-bindings)
-6. [Custom Voice & Sounds](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#custom-voice-&-sounds)
+6. [Custom Voice & Sounds](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#custom-voice--sounds)
 
 
 ## Configs, the DOs and DON'Ts
