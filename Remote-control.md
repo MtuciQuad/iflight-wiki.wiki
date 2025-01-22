@@ -1,3 +1,12 @@
+## Contents
+1. [Configs, the DOs and DON'Ts](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#configs-the-dos-and-donts)
+2. [Switching On](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#switching-on)
+3. [Binding](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#binding)
+4. [Controls](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#controls)
+5. [Channels bindings](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#channels-bindings)
+6. [Custom Voice & Sounds](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#custom-voice-&-sounds)
+
+
 ## Configs, the DOs and DON'Ts
 Throughout the development cycle, the Radiomaster series controllers are used, thus the config file for the correct settings can be found [HERE](https://github.com/MtuciQuad/iflight-wiki/blob/main/model00.yml).
 If you wish to configure the controller yourself, firstly check which radio control protocol your drone is using.
