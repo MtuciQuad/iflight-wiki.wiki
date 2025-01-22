@@ -1,10 +1,10 @@
 ## Contents
-1. [Configs, the DOs and DON'Ts](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#configs-the-dos-and-donts)
-2. [Switching On](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#switching-on)
-3. [Binding](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#binding)
-4. [Controls](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#controls)
-5. [Channels bindings](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#channels-bindings)
-6. [Custom Voice & Sounds](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/_edit#custom-voice-&-sounds)
+1. [Configs, the DOs and DON'Ts](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#configs-the-dos-and-donts)
+2. [Switching On](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#switching-on)
+3. [Binding](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#binding)
+4. [Controls](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#controls)
+5. [Channels bindings](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#channels-bindings)
+6. [Custom Voice & Sounds](https://github.com/MtuciQuad/iflight-wiki/wiki/Remote-control/#custom-voice-&-sounds)
 
 
 ## Configs, the DOs and DON'Ts
